@@ -18,7 +18,7 @@ Software Engineer | Systems Analyst | Full-Stack Developer
 
 ## About Me
 
-I'm **Souat Sadik (Souat Sadi Khan)**, a Software Engineer at **CorpoEx Pte. Ltd. (Singapore)"" concern of **Corporate Projukti Limited**, based in Dhaka, Bangladesh.
+I'm **Souat Sadik (Souat Sadi Khan)**, a Software Engineer at **Corporate Projukti Limited**, working with its Singapore-based venture, **CorpoEx Pte. Ltd.**, based in Dhaka, Bangladesh.
 
 I'm a software engineer specializing in full-stack web development, backend engineering, system analysis, and software architecture.
 
