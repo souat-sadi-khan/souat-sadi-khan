@@ -354,15 +354,17 @@ Beyond programming languages and frameworks, my work focuses on building complet
 ## GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=souat-sadi-khan&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true" alt="Souat Sadik GitHub Statistics" />
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=souat-sadi-khan&show_icons=true&theme=transparent&hide_border=true"
+    alt="Souat Sadik GitHub Statistics"
+  />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=souat-sadi-khan&layout=compact&theme=transparent&hide_border=true" alt="Souat Sadik Most Used Programming Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=souat-sadi-khan&theme=transparent&hide_border=true" alt="GitHub Contribution Streak" />
+  <img
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=souat-sadi-khan&layout=compact&theme=transparent&hide_border=true"
+    alt="Souat Sadik Most Used Languages"
+  />
 </p>
 
 ---
